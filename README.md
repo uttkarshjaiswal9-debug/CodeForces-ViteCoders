@@ -6,22 +6,22 @@
 
 | Total Problems | Topics |
 |---|---|
-| 14 | 10 |
+| 15 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (1)
+- [brute force](#brute-force) (2)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (3)
 - [dp](#dp) (3)
-- [greedy](#greedy) (5)
-- [implementation](#implementation) (11)
+- [greedy](#greedy) (6)
+- [implementation](#implementation) (12)
 - [math](#math) (3)
-- [sortings](#sortings) (2)
+- [sortings](#sortings) (3)
 - [strings](#strings) (1)
-- [two pointers](#two-pointers) (6)
+- [two pointers](#two-pointers) (7)
 
 ---
 
@@ -29,6 +29,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 
 ### constructive algorithms
@@ -59,6 +60,7 @@
 |---|---------|------------|----------|
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
+| 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 | 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.java) |
 | 1843B | [Long Long](https://codeforces.com/contest/1843/problem/B) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1843/B%20-%20Long%20Long/solution.java) |
@@ -75,6 +77,7 @@
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
+| 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
 | 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.java) |
@@ -92,6 +95,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.java) |
+| 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.java) |
 
 ### strings
@@ -106,6 +110,7 @@
 |---|---------|------------|----------|
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
+| 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 | 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.java) |
 | 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.java) |
