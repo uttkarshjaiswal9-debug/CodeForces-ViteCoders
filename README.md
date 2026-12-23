@@ -6,22 +6,22 @@
 
 | Total Problems | Topics |
 |---|---|
-| 16 | 10 |
+| 17 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (3)
+- [brute force](#brute-force) (4)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (3)
-- [dp](#dp) (3)
-- [greedy](#greedy) (6)
-- [implementation](#implementation) (13)
+- [dp](#dp) (4)
+- [greedy](#greedy) (7)
+- [implementation](#implementation) (14)
 - [math](#math) (3)
 - [sortings](#sortings) (3)
 - [strings](#strings) (2)
-- [two pointers](#two-pointers) (8)
+- [two pointers](#two-pointers) (9)
 
 ---
 
@@ -29,6 +29,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1359B | [New Theatre Square](https://codeforces.com/contest/1359/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1359/B%20-%20New%20Theatre%20Square/solution.java) |
 | 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
@@ -53,6 +54,7 @@
 |---|---------|------------|----------|
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.java) |
+| 1359B | [New Theatre Square](https://codeforces.com/contest/1359/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1359/B%20-%20New%20Theatre%20Square/solution.java) |
 | 1398C | [Good Subarrays](https://codeforces.com/contest/1398/problem/C) | 1600 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1398/C%20-%20Good%20Subarrays/solution.java) |
 
 ### greedy
@@ -60,6 +62,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
+| 1359B | [New Theatre Square](https://codeforces.com/contest/1359/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1359/B%20-%20New%20Theatre%20Square/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
 | 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
@@ -76,6 +79,7 @@
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.java) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.java) |
+| 1359B | [New Theatre Square](https://codeforces.com/contest/1359/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1359/B%20-%20New%20Theatre%20Square/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
 | 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
@@ -112,6 +116,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
+| 1359B | [New Theatre Square](https://codeforces.com/contest/1359/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1359/B%20-%20New%20Theatre%20Square/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
 | 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
