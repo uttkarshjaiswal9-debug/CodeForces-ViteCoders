@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 20 | 11 |
+| 21 | 12 |
 
 ---
 
@@ -14,15 +14,16 @@
 
 - [binary search](#binary-search) (2)
 - [brute force](#brute-force) (4)
+- [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (3)
 - [dp](#dp) (4)
 - [greedy](#greedy) (7)
 - [implementation](#implementation) (17)
-- [math](#math) (3)
+- [math](#math) (4)
 - [sortings](#sortings) (3)
 - [strings](#strings) (2)
-- [two pointers](#two-pointers) (12)
+- [two pointers](#two-pointers) (13)
 
 ---
 
@@ -41,6 +42,12 @@
 | 1689A | [Lex String](https://codeforces.com/contest/1689/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1689/A%20-%20Lex%20String/solution.java) |
 | 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
 | 1798B | [Three Sevens](https://codeforces.com/contest/1798/problem/B) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1798/B%20-%20Three%20Sevens/solution.java) |
+
+### combinatorics
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 
 ### constructive algorithms
 
@@ -105,6 +112,7 @@
 |---|---------|------------|----------|
 | 1398C | [Good Subarrays](https://codeforces.com/contest/1398/problem/C) | 1600 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1398/C%20-%20Good%20Subarrays/solution.java) |
 | 1430C | [Numbers on Whiteboard](https://codeforces.com/contest/1430/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1430/C%20-%20Numbers%20on%20Whiteboard/solution.java) |
+| 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 | 1843B | [Long Long](https://codeforces.com/contest/1843/problem/B) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1843/B%20-%20Long%20Long/solution.java) |
 
 ### sortings
@@ -136,6 +144,7 @@
 | 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 | 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.java) |
+| 1840C | [Ski Resort](https://codeforces.com/contest/1840/problem/C) | 1000 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1840/C%20-%20Ski%20Resort/solution.java) |
 | 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.java) |
 | 1843B | [Long Long](https://codeforces.com/contest/1843/problem/B) | 800 | [Java 21](https://github.com/uttkarshjaiswal9-debug/CodeForces-ViteCoders/blob/HEAD/1843/B%20-%20Long%20Long/solution.java) |
 
